@@ -1,124 +1,62 @@
 <h1 align="center">Hi, I'm Abdul Rehman 👋</h1>
-<h3 align="center">AI Engineer | Data Scientist | Generative AI Freelancer</h3>
+<h3 align="center">AI Engineer · Generative AI, LLMs, RAG & Agentic AI · Machine Learning · NLP · Computer Vision</h3>
 
 <p align="center">
-  <a href="mailto:a4rehman.ai@gmail.com">
-    <img src="https://img.shields.io/badge/Email-a4rehman.ai%40gmail.com-red?style=flat&logo=gmail">
-  </a>
-  <a href="https://www.linkedin.com">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin">
-  </a>
-  <a href="https://www.fiverr.com">
-    <img src="https://img.shields.io/badge/Fiverr-Freelancer-green?style=flat&logo=fiverr">
-  </a>
+  <a href="https://abdul-rehman-ai.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-abdul--rehman--ai.vercel.app-0A66C2?style=flat&logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/abdul-rehman-ai001"><img src="https://img.shields.io/badge/LinkedIn-abdul--rehman--ai001-0A66C2?style=flat&logo=linkedin&logoColor=white"></a>
+  <a href="https://huggingface.co/a4rehman-ai1"><img src="https://img.shields.io/badge/Hugging%20Face-a4rehman--ai1-FFD21E?style=flat&logo=huggingface&logoColor=black"></a>
+  <a href="mailto:a4rehman.ai@gmail.com"><img src="https://img.shields.io/badge/Email-a4rehman.ai%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"></a>
 </p>
 
 ---
 
-## 🚀 About Me
+## About me
 
-I’m a **freelance AI Engineer** with 2+ years of hands-on experience building real-world AI systems.  
-I specialize in **Generative AI, LLMs, Computer Vision, NLP, and Time Series Forecasting**, turning complex data into production-ready solutions.
+I'm an AI Engineer from Pakistan building Generative AI and machine learning systems that hold up outside the notebook: RAG pipelines, AI agents, LLM evaluation and production ML models.
 
-I enjoy working on **end-to-end pipelines**, from data engineering and feature creation to model deployment using CI/CD and MLOps practices.
+- 🎓 Final-year BS Computer Science student at **Bahauddin Zakariya University (BZU)**, graduating 2027
+- 💼 About a year of hands-on AI/ML engineering, including a **Data Science internship at 100Solutionz** (Aug–Oct 2025) and freelance AI work on Fiverr and Upwork
+- 🔭 Looking for **Junior AI Engineer, ML Engineer and Generative AI / LLM Engineer** roles (Lahore on-site/hybrid or remote)
 
----
+## Selected work
 
-## 🧠 Core Expertise
+| Project | What it shows |
+| --- | --- |
+| **LLM Judge for Agentic RAG** | LLM-as-a-Judge with 17 evaluation criteria; improved TPR by 10% and TNR by 6% |
+| **Query router (Qwen)** | Small-model intent classification routing 50K+ queries a day |
+| **CASA credit card churn prediction + CI/CD** | 87% churn recall across 150+ branches |
+| **ATM cash optimization** | Prophet forecasting that cut cash shortages by 90% (about PKR 5M a year) |
+| [**Medical chatbot (Advanced RAG)**](https://github.com/a4rehman/medical-chatbot-advanced-rag) | RAG over medical and PDF documents with Gemini and Pinecone |
+| [**Computer vision defect detection**](https://github.com/a4rehman/computer-vision-defect-detection) | Steel defect detection with MobileNet and ResNet (92% accuracy) |
 
-- Generative AI & LLM Applications (RAG, Agentic AI)
-- Machine Learning & Deep Learning
-- Computer Vision & NLP
-- Time Series Forecasting
-- Feature Engineering & Model Interpretability
-- MLOps, CI/CD & Cloud Deployment
+More to explore:
+[llm-evaluation](https://github.com/a4rehman/llm-evaluation) ·
+[small-language-model-finetuning](https://github.com/a4rehman/small-language-model-finetuning) ·
+[agentic-tool-suite](https://github.com/a4rehman/agentic-tool-suite) ·
+[ai-cold-outreach-system](https://github.com/a4rehman/ai-cold-outreach-system) ·
+[customer-churn-prediction](https://github.com/a4rehman/customer-churn-prediction) ·
+[mlops-mini-project](https://github.com/a4rehman/mlops-mini-project)
 
----
+The internship projects belong to 100Solutionz, so their code isn't public.
 
-## 🛠️ Tech Stack (Skills with Icons)
+## Tech stack
 
-### 👨‍💻 Programming & Data
+**Languages & data:** Python, SQL, Pandas, NumPy
+**ML & deep learning:** Scikit-learn, PyTorch, TensorFlow, Prophet
+**Generative AI:** LangChain, LangGraph, Gemini API, Qwen, Hugging Face, RAG, Agentic AI, LLM evaluation
+**Vector databases:** Pinecone, ChromaDB, FAISS
+**Apps & MLOps:** FastAPI, Streamlit, Docker, Git, GitHub, CI/CD
+
 <p>
-  <img src="https://skillicons.dev/icons?i=python,r,cpp,mysql,mongodb" />
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,fastapi,docker,git,github,mysql" />
 </p>
 
-### 📊 Data Science & Visualization
-<p>
-  <img src="https://skillicons.dev/icons?i=pandas,numpy,matplotlib" />
-</p>
-
-### 🤖 Machine Learning & AI
-<p>
-  <img src="https://img.shields.io/badge/Machine%20Learning-blue?style=flat">
-  <img src="https://img.shields.io/badge/Deep%20Learning-purple?style=flat">
-  <img src="https://img.shields.io/badge/NLP-orange?style=flat">
-  <img src="https://img.shields.io/badge/Computer%20Vision-green?style=flat">
-  <img src="https://img.shields.io/badge/Reinforcement%20Learning-red?style=flat">
-</p>
-
-### 🧠 Generative AI & LLM Ops
-<p>
-  <img src="https://img.shields.io/badge/RAG-black?style=flat">
-  <img src="https://img.shields.io/badge/LangChain-blue?style=flat">
-  <img src="https://img.shields.io/badge/LangGraph-purple?style=flat">
-  <img src="https://img.shields.io/badge/Prompt%20Engineering-orange?style=flat">
-  <img src="https://img.shields.io/badge/Agentic%20AI-green?style=flat">
-</p>
-
-### ☁️ Cloud, MLOps & Deployment
-<p>
-  <img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes" />
-</p>
-
----
-
-## 📌 Featured Projects
-
-### 🔹 Credit Card Churn Prediction (CI/CD Pipeline)
-- Built predictive ML models with advanced feature engineering  
-- Improved prediction accuracy by **25%+**
-- Integrated CI/CD pipelines with enterprise databases  
-- Used SHAP for model interpretability
-
-### 🔹 Medical & Research Chatbot (Agentic RAG)
-- Hybrid Search (keyword + semantic)
-- Google Gemini + Pinecone Vector DB
-- Context-aware retrieval for EHRs and research papers
-
-### 🔹 Steel Defect Detection (Computer Vision)
-- CNN ResNet with Transfer Learning
-- Achieved **92% accuracy**
-- Improved production quality and maintenance efficiency
-
-### 🔹 Stock Price Forecasting
-- ARIMA, SARIMA, Holt-Winters
-- Multi-market forecasting (Saudi Arabia)
-- Monthly predictive insights with seasonality handling
-
----
-
-## 📈 GitHub Stats
+## GitHub stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=a4rehman&show_icons=true&theme=tokyonight" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=a4rehman&theme=tokyonight" />
-</p>
+## Let's connect
 
----
-
-## 🤝 Let’s Collaborate
-
-I’m open to:
-- AI & Generative AI projects  
-- LLM-based systems and RAG pipelines  
-- Freelance and long-term collaborations  
-
-📧 **Email:** a4rehman.ai@gmail.com  
-📍 **Location:** Lahore, Pakistan  
-
----
-
-⭐ If you like my work, feel free to star my repositories!
+Hiring, or building something with AI? Reach me at **a4rehman.ai@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/abdul-rehman-ai001).
